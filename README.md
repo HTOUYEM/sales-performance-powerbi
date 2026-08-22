@@ -2,36 +2,35 @@
 
 <p align="center">
   <img src="images/dashboard.png"
-       alt="Tableau de bord Power BI - Performance commerciale"
+       alt="Sales Performance & Customer Analytics Dashboard"
        width="100%">
 </p>
 
-Tableau de bord interactif développé avec **Power BI** pour suivre la performance commerciale et explorer les résultats par produits et clients.
+Dashboard interactif développé avec **Power BI** pour analyser la performance commerciale à partir des données AdventureWorks et explorer les résultats par **clients, produits et périodes**.
 
-## Vue d'ensemble
+## Problème métier
 
-Ce projet utilise les données **AdventureWorks** pour construire un rapport décisionnel centré sur le suivi des ventes, de la rentabilité, des commandes et des retours.
+L'objectif est de disposer d'une vue synthétique de la performance commerciale tout en permettant d'approfondir l'analyse selon différentes dimensions.
 
-Le rapport combine une vue synthétique des principaux KPI avec des pages d'analyse détaillées sur les **clients** et les **produits**.
+Le rapport permet notamment de suivre les ventes et la rentabilité, d'analyser l'évolution des commandes et des retours, et d'identifier les produits et segments clients qui contribuent aux résultats.
 
-## Méthode
+## Démarche
 
-**Données → Modélisation → Mesures DAX → KPI → Visualisation → Analyse**
+**Données → Préparation & modélisation → DAX → KPI → Visualisation → Analyse**
 
-Les données AdventureWorks sont structurées dans Power BI afin d'alimenter les mesures et indicateurs nécessaires à l'analyse commerciale. Les visualisations interactives permettent ensuite d'explorer la performance globale et d'approfondir les résultats selon différentes dimensions.
+Les données sont structurées dans Power BI pour soutenir l'analyse. Des **mesures DAX** alimentent les principaux KPI et permettent leur recalcul dynamique selon le contexte de filtrage.
 
-> Le terme **ETL** n'est volontairement pas utilisé ici : le README met uniquement en avant les étapes effectivement établies dans le projet.
+Le rapport est ensuite organisé en plusieurs vues interactives afin de passer rapidement des indicateurs globaux aux analyses détaillées des clients et des produits.
 
-## Résultats clés
+## Résultats
 
-| Indicateur | Résultat |
-|---|---:|
-| Chiffre d'affaires | **24,9 M$** |
-| Profit | **10,5 M$** |
-| Commandes | **25,2 K** |
-| Taux de retour | **2,2 %** |
+| Chiffre d'affaires | Profit | Commandes | Taux de retour |
+|---:|---:|---:|---:|
+| **24,9 M$** | **10,5 M$** | **25,2 K** | **2,2 %** |
 
-Le dashboard permet également de suivre l'évolution du chiffre d'affaires, les performances mensuelles ainsi que les catégories et produits qui contribuent aux résultats.
+Le dashboard permet également de suivre les tendances temporelles, de comparer les performances mensuelles et d'explorer les résultats par catégories, produits et clients.
+
+### Analyse clients
 
 <p align="center">
   <img src="images/customers_detail.png"
@@ -39,46 +38,22 @@ Le dashboard permet également de suivre l'évolution du chiffre d'affaires, les
        width="85%">
 </p>
 
+### Analyse produits
+
 <p align="center">
   <img src="images/product_detail.png"
        alt="Analyse détaillée des produits"
        width="85%">
 </p>
 
-## Compétences mises en œuvre
+## Stack & compétences
 
-**Power BI · DAX · Modélisation de données · KPI · Analyse commerciale · Visualisation de données · Reporting interactif**
+`Power BI` · `DAX` · `Data Modeling` · `KPI` · `Data Visualization` · `Business Intelligence` · `Analyse commerciale`
 
-Le rapport mobilise également la navigation entre pages, les filtres interactifs et plusieurs fonctionnalités analytiques de Power BI.
+Le projet met en pratique la construction d'indicateurs, la conception de rapports interactifs, l'analyse multidimensionnelle et la communication visuelle de résultats métier.
 
-Ce projet a accompagné ma montée en compétences en **Business Intelligence avec Power BI** et la mise en pratique d'une formation dédiée.
-
-🎓 **Formation associée :** [Microsoft Power BI Desktop for Business Intelligence (Udemy)](https://www.udemy.com/certificate/UC-15537888-db34-4ef5-98fa-d925f5ce9ded/)
-
-## Structure du projet
-
-```text
-sales-performance-powerbi/
-├── dashboard/
-│   └── Sales_Performance_Dashboard.pbix
-├── images/
-│   ├── dashboard.png
-│   ├── customers_detail.png
-│   └── product_detail.png
-├── .gitignore
-└── README.md
-```
-
-## Utilisation
-
-Télécharger `dashboard/Sales_Performance_Dashboard.pbix` et l'ouvrir avec **Power BI Desktop** pour explorer le rapport interactif.
+🎓 [**Microsoft Power BI Desktop for Business Intelligence — Udemy**](https://www.udemy.com/certificate/UC-15537888-db34-4ef5-98fa-d925f5ce9ded/)
 
 ## Données
 
-Le projet utilise **AdventureWorks**, un jeu de données de démonstration utilisé pour l'apprentissage et la mise en pratique de solutions de Business Intelligence.
-
----
-
-### Note
-
-Ce projet a été réalisé à des fins **d'apprentissage et de portfolio**. Les données AdventureWorks servent de support à la démonstration de compétences en modélisation, analyse et visualisation avec Power BI. Les indicateurs présentés s'inscrivent dans le contexte de ce jeu de données et ne représentent pas les résultats d'une entreprise réelle.
+**AdventureWorks** — jeu de données de démonstration utilisé pour développer cette solution de Business Intelligence.
